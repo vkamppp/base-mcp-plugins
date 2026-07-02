@@ -1,0 +1,6 @@
+# Database plugin configuration
+debug: false
+log_level: INFO
+database_url: "sqlite:///data/base.db"
+max_query_rows: 1000
+read_only: false

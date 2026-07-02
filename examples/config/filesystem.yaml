@@ -1,0 +1,9 @@
+# Filesystem plugin configuration
+debug: false
+log_level: INFO
+allowed_paths:
+  - /data
+  - /workspace
+max_file_size_mb: 50
+enable_write: true
+enable_delete: false

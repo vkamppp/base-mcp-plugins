@@ -1,0 +1,49 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "python",
+      "args": ["-m", "plugins.filesystem"],
+      "env": {
+        "ALLOWED_PATHS": "/data,/workspace",
+        "ENABLE_DELETE": "false"
+      }
+    },
+    "web_search": {
+      "command": "python",
+      "args": ["-m", "plugins.web_search"],
+      "env": {
+        "SEARCH_PROVIDER": "duckduckgo"
+      }
+    },
+    "database": {
+      "command": "python",
+      "args": ["-m", "plugins.database"],
+      "env": {
+        "DATABASE_URL": "sqlite:///data/base.db",
+        "MAX_QUERY_ROWS": "1000"
+      }
+    },
+    "api_connector": {
+      "command": "python",
+      "args": ["-m", "plugins.api_connector"],
+      "env": {
+        "API_TIMEOUT": "60"
+      }
+    },
+    "memory": {
+      "command": "python",
+      "args": ["-m", "plugins.memory"],
+      "env": {
+        "MEMORY_STORE_PATH": "/data/memory"
+      }
+    },
+    "code_executor": {
+      "command": "python",
+      "args": ["-m", "plugins.code_executor"],
+      "env": {
+        "EXEC_TIMEOUT": "30",
+        "EXEC_LANGUAGES": "python,shell"
+      }
+    }
+  }
+}
